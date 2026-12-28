@@ -1,0 +1,80 @@
+body {
+    font-family: sans-serif;
+}
+
+header{
+    background-image:linear-gradient(to right, #c6f4ff, #73e3ff);
+    height:60px;
+    padding-top:5px;
+    border-radius:15px;
+}
+
+header a{
+   background-color: rgb(194, 237, 255),rgb(112, 222, 255);
+   color: rgb(255, 255, 255);
+   text-decoration: none;
+   border-radius: 6px;
+   padding: 6px;
+   font-size: 45px;
+   transition: all 0.5s linear;
+   margin-left:20px;
+   margin-top:50px;
+}
+
+main h2{
+    background:linear-gradient(to right, #00ccff, #6de2ff);
+    background-clip: text;
+    color:transparent;
+    font-size:30px;
+}
+
+
+main h1{
+  color: #9fecff;
+  text-align: center;
+  font-size: 70px;
+  text-shadow: 7px 7px 8px rgb(112, 222, 255);
+}
+
+p{
+    background:linear-gradient(to right, #00ccff, #6de2ff);
+    background-clip: text;
+    color:transparent;
+    font-size:25px;
+}
+
+.hobbies-block {
+    width: 500px;
+    margin: 0 auto;
+    border-left:3px solid #00ccff;
+    padding-left:5px;
+}
+
+.hobbies-bloc {
+    width: 500px;
+    margin: 0 auto;
+}
+
+.hobbies-blok {
+    width: 500px;
+    margin: 0 auto;
+}
+
+header a:hover{
+  background-color: rgb(141, 242, 255);
+  color: rgb(238, 245, 255);
+  transition: all 0.5s linear;
+  box-shadow: inset 1px 1px 5px 5px #85e7ff;
+  border-radius:7px;
+  max-width:147px;
+}
+
+footer {
+  background-image: linear-gradient(to right  , rgb(163, 229, 255),rgb(62, 203, 255));
+  padding: 20px;
+  margin-top: 50px;
+}
+
+main a{
+    color:#85e7ff;
+}
